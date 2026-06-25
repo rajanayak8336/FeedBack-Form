@@ -1,4 +1,4 @@
-import './Feedback.css'
+import './FeedBack.css'
 
 import React, { useState } from "react";
 
